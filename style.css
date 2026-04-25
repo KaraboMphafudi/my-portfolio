@@ -271,3 +271,78 @@ footer {
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: var(--bg-deep); }
 ::-webkit-scrollbar-thumb { background: var(--cyan); border-radius: 10px; }
+
+/* ===== SKILLS TAGS ===== */
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.skill-tag {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  color: var(--cyan);
+  border: 1px solid var(--cyan);
+  border-radius: 3px;
+  padding: 6px 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  transition: opacity 0.3s, box-shadow 0.3s;
+}
+
+.skill-tag:hover {
+  opacity: 1;
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+.skill-tag i {
+  font-size: 24px;
+  margin-right: 6px;
+  color: var(--cyan);
+  vertical-align: middle;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  header {
+    padding: 40px 16px;
+  }
+
+  header h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .skills-tags {
+    gap: 8px;
+  }
+
+  .skill-tag {
+    font-size: 10px;
+    padding: 5px 10px;
+  }
+
+  .skill-tag i {
+    font-size: 14px;
+  }
+
+  section {
+    margin: 30px 16px;
+    padding: 28px 20px;
+  }
+
+  .project-card {
+    padding: 18px;
+  }
+
+}
