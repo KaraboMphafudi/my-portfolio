@@ -24,6 +24,7 @@
 /* ===== BASE ===== */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 body {
@@ -131,7 +132,9 @@ section {
 
 section:hover {
   border-color: var(--cyan);
-  box-shadow: 0 0 30px var(--cyan-glow), inset 0 0 30px var(--cyan-glow);
+  box-shadow: 0 0 40px var(--cyan-glow), 
+              inset 0 0 40px var(--cyan-glow),
+              0 0 80px var(--cyan-glow);
 }
 
 .section-label {
@@ -169,8 +172,9 @@ section p {
   transform: translateY(0);
 }
 
+
 /* ===== SKILLS LIST ===== */
-ul {
+section ul {
   list-style: none;
   padding: 0;
   display: flex;
@@ -178,7 +182,7 @@ ul {
   gap: 10px;
 }
 
-ul li {
+section ul li {
   background-color: #0d0d22;
   color: var(--cyan);
   border: 1px solid var(--cyan-dim);
@@ -189,12 +193,12 @@ ul li {
   transition: background-color 0.2s, border-color 0.2s;
 }
 
-ul li:hover {
+section ul li:hover {
   background-color: #12122e;
   border-color: var(--cyan);
 }
 
-ul li::before {
+section ul li::before {
   content: '▹ ';
   color: var(--cyan);
 }
@@ -345,4 +349,59 @@ footer {
     padding: 18px;
   }
 
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(7, 7, 26, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--cyan-dim);
+  padding: 16px 40px;
+}
+
+.nav-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  color: var(--cyan);
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px var(--cyan);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  color: var(--text-muted);
+  text-decoration: none;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--cyan);
+  text-shadow: 0 0 8px var(--cyan);
+}
+
+.nav-links a.active {
+  color: var(--cyan);
+  text-shadow: 0 0 8px var(--cyan);
 }
